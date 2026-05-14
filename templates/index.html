@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Polo Enfant - OnStore</title>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/static/css/style.css">
+	
+
+<!-- Meta Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '4443211412617560');
+fbq('track', 'PageView');
+fbq('track', 'ViewContent'); // 👈 ADD THIS
+
+</script>
+<noscript><img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=4443211412617560&ev=PageView&noscript=1"/></noscript>
+<!-- End Meta Pixel Code -->
+		
+</head>
+
+<body>
+
+    <!-- Sticky Top Banner -->
+    <div class="top-banner" data-i18n="top_banner">
+        <button id="langToggle" class="lang-btn">🇫🇷 Français</button>
+
+        🚚 الدفع عند الاستلام | التوصيل لـ 58 ولاية
+    </div>
+
+    <!-- Sticky Language Toggle -->
+
+
+    <!-- Product Hero / Carousel -->
+    <section class="hero-carousel" style="max-width: 600px; margin: 0 auto;">
+        <div class="carousel-container">
+            <img src="/static/img/carousel/1.jpeg" alt="Polo Enfant 1" class="carousel-img active">
+            <img src="/static/img/carousel/2.jpeg" alt="Polo Enfant 2" class="carousel-img">
+            <img src="/static/img/carousel/3.jpeg" alt="Polo Enfant 3" class="carousel-img">
+            <img src="/static/img/carousel/4.jpeg" alt="Polo Enfant 4" class="carousel-img">
+            <img src="/static/img/carousel/5.jpeg" alt="Polo Enfant 5" class="carousel-img">
+            <img src="/static/img/carousel/6.jpeg" alt="Polo Enfant 6" class="carousel-img">
+            <img src="/static/img/carousel/7.jpeg" alt="Polo Enfant 7" class="carousel-img">
+			<img src="/static/img/carousel/8.jpeg" alt="Polo Enfant 8" class="carousel-img">
+
+            <button class="carousel-btn prev">❯</button>
+            <button class="carousel-btn next">❮</button>
+
+            <div class="carousel-dots">
+                <span class="dot active"></span>
+                <span class="dot"></span>
+                <span class="dot"></span>
+                <span class="dot"></span>
+                <span class="dot"></span>
+                <span class="dot"></span>
+                <span class="dot"></span>
+                <span class="dot"></span>
+
+            </div>
+        </div>
+    </section>
+
+    <div class="product-info">
+        <h1 class="headline" data-i18n="headline">بولو للأطفال روعة - راحة كاملة (4-14 سنة)</h1>
+        <p class="description" data-i18n="desc">فرح وليدك بالأناقة والراحة لي يستاهلها مع التشكيلة الجديدة تاعنا.</p>
+        <div class="price-container">
+            <span class="price-old">2600 DA</span>
+            <span class="price-current">2200 DA</span>
+        </div>
+    </div>
+    </section>
+
+    <!-- Bundle Offer -->
+    <section class="bundle-section">
+        <div class="bundle-box">
+            <h3 data-i18n="bundle_title">🔥 عرض خاص 🔥</h3>
+            <p data-i18n="bundle_desc">دي <strong>2 أطقم</strong> في بلاصة 1 واستفاد من تخفيض !</p>
+            <div class="bundle-price">4200 DA</div>
+            <label class="bundle-checkbox-container">
+                <input type="checkbox" id="bundleOffer" name="bundleOffer">
+                <span class="checkmark"></span>
+                <span class="checkbox-text" data-i18n="bundle_checkbox"> أطلب 2 أطقم بـ 4200 دج!</span>
+            </label>
+            <div id="bundleSecondProduct" class="hidden">
+                <p style="margin-top: 15px; font-weight: 600; font-size: 14px;" data-i18n="bundle_second_target">المنتج
+                    الثاني:</p>
+                <select id="color2" class="form-input">
+                    <option value="" disabled selected data-i18n="color_2">لون الطقم الـ 2</option>
+                    <option value="Bleu" data-i18n="color_bleu">أزرق (Bleu)</option>
+                    <option value="Rouge" data-i18n="color_rouge">أحمر (Rouge)</option>
+                    <option value="Noir" data-i18n="color_noir">أسود (Noir)</option>
+                    <option value="Blanc" data-i18n="color_blanc">أبيض (Blanc)</option>
+                    <option value="Gris" data-i18n="color_gris">رمادي (Gris)</option>
+                </select>
+                <select id="size2" class="form-input">
+                    <option value="" disabled selected data-i18n="size_2">عمر/قياس الـ 2</option>
+                    <option value="4 ans">4 ans</option>
+                    <option value="6 ans">6 ans</option>
+                    <option value="8 ans">8 ans</option>
+                    <option value="10 ans">10 ans</option>
+                    <option value="12 ans">12 ans</option>
+                    <option value="14 ans">14 ans</option>
+                </select>
+            </div>
+        </div>
+    </section>
+
+    <!-- Checkout Form Section -->
+    <section class="checkout-section" id="checkout">
+        <h2 class="section-title" data-i18n="section_title">اطلب الآن</h2>
+        <form class="checkout-form" id="checkoutForm">
+            <!-- Product selection -->
+            <div class="form-group row-group">
+                <select id="color" name="color" class="form-input" required>
+                    <option value="" disabled selected data-i18n="color_1">خير اللون *</option>
+                    <option value="Bleu" data-i18n="color_bleu">بيج (EA Beige)</option>
+                    <option value="Rouge" data-i18n="color_rouge">أحمر (EA Rouge)</option>
+                    <option value="Noir" data-i18n="color_noir">أسود (EA Noir)</option>
+                    <option value="Blanc" data-i18n="color_blanc">أبيض (Jordan Blanc)</option>
+                    <option value="Gris" data-i18n="color_gris">عنابي (Jordan grenat)</option>
+				    <option value="Gris" data-i18n="color_gris">أخضر  (EA vert)</option>
+
+                </select>
+
+                <select id="size" name="size" class="form-input" required>
+                    <option value="" disabled selected data-i18n="size_1">العمر/المقياس *</option>
+                    <option value="4 ans">4 ans</option>
+                    <option value="6 ans">6 ans</option>
+                    <option value="8 ans">8 ans</option>
+                    <option value="10 ans">10 ans</option>
+                    <option value="12 ans">12 ans</option>
+                    <option value="14 ans">14 ans</option>
+                </select>
+            </div>
+
+            <!-- User details -->
+            <div class="form-group">
+                <input type="text" id="fullName" name="fullName" class="form-input" placeholder="الاسم الكامل *"
+                    data-i18n-ph="name_placeholder" required>
+            </div>
+
+            <div class="form-group">
+                <input type="tel" id="phone" name="phone" class="form-input" placeholder="رقم الهاتف (05، 06، 07) *"
+                    data-i18n-ph="phone_placeholder" maxlength="10" required>
+                <span class="error-msg" id="phoneError" data-i18n="phone_error">الرقم لازم يكون فيه 10 أرقام ويبدا بـ
+                    05، 06 ولا 07.</span>
+            </div>
+
+
+            <div class="form-group">
+                <select id="wilaya" name="wilaya" class="form-input" required>
+                    <option value="" disabled selected data-i18n="wilaya_placeholder">خير الولاية *</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <select id="commune" name="commune" class="form-input" disabled required>
+                    <option value="" disabled selected data-i18n="commune_placeholder">بلدية التوصيل *</option>
+                </select>
+            </div>
+
+            <div class="form-group delivery-type-group">
+                <p style="margin-bottom: 8px; font-weight: 600;" data-i18n="delivery_type_title">نوع التوصيل *</p>
+                <div style="display: flex; gap: 15px;">
+                    <label style="display: flex; align-items: center; gap: 5px;">
+                        <input type="radio" name="delivery_type" value="Domicile" checked>
+                        <span data-i18n="del_domicile">توصيل للمنزل (Domicile)</span>
+                    </label>
+                    <label style="display: flex; align-items: center; gap: 5px;">
+                        <input type="radio" name="delivery_type" value="Stop Desk">
+                        <span data-i18n="del_desk">مكتب التوصيل (Stop Desk)</span>
+                    </label>
+                </div>
+            </div>
+
+            <div class="total-display">
+                <span data-i18n="total_text">المجموع (بالتوصيل):</span> <span id="finalTotal">2200 DA</span>
+            </div>
+
+        </form>
+    </section>
+
+    <!-- Spacer so the button doesn't cover content at the bottom -->
+    <div style="height: 100px;"></div>
+
+    <!-- Sticky Submit Button -->
+    <div class="sticky-action">
+        <button id="submitBtn" class="vibrant-btn" data-i18n="submit_btn">أكد الطلب </button>
+    </div>
+
+    <!-- Success Modal -->
+    <div id="successModal" class="modal">
+        <div class="modal-content">
+            <h2 style="color: #2e7d32;" data-i18n="success_title">الطلب نجح! 🎉</h2>
+            <p data-i18n="success_desc">يعطيك الصحة على الطلب. الفريق تاعنا راح يعيطلك في أقرب وقت باش نأكدو الطلبية.
+            </p>
+        </div>
+    </div>
+
+    <script src="/static/js/algeria_data.js"></script>
+    <script src="/static/js/app.js"></script>
+</body>
+
+</html>

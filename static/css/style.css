@@ -1,0 +1,378 @@
+/* Base styles and calm typography */
+:root {
+    --bg-color: #f8fafc;
+    --text-main: #334155;
+    --text-muted: #64748b;
+    --vibrant-action: #ff6b00; /* vibrant orange for actions */
+    --vibrant-hover: #e66000;
+    --white: #ffffff;
+    --border: #e2e8f0;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Outfit', sans-serif;
+    background-color: var(--bg-color);
+    color: var(--text-main);
+    line-height: 1.5;
+    -webkit-font-smoothing: antialiased;
+}
+
+/* Sticky Top Banner */
+.top-banner {
+    position: sticky;
+    top: 0;
+    width: 100%;
+    background-color: #1e293b;
+    color: var(--white);
+    text-align: center;
+    padding: 10px;
+    font-size: 14px;
+    font-weight: 600;
+    z-index: 100;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+/* Sticky Lang Bar */
+.lang-bar {
+    position: sticky;
+    top: 40px; /* immediately below top-banner */
+    background: rgba(255, 255, 255, 0.95);
+    backdrop-filter: blur(5px);
+    text-align: left; /* Placed left when in RTL */
+    padding: 8px 15px;
+    z-index: 99;
+    border-bottom: 1px solid var(--border);
+    box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+}
+
+html[dir="ltr"] .lang-bar {
+    text-align: right;
+}
+
+.lang-btn {
+    border: 1px solid var(--border);
+    background: #fff;
+    color: var(--text-main);
+    padding: 6px 14px;
+    border-radius: 20px;
+    font-size: 13px;
+    cursor: pointer;
+    font-family: 'Outfit', 'Cairo', sans-serif;
+    font-weight: 600;
+    transition: background 0.2s, box-shadow 0.2s;
+}
+
+.lang-btn:hover {
+    background: #f1f5f9;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+/* Hero Section */
+.hero {
+    background: var(--white);
+    padding-bottom: 20px;
+    border-bottom: 1px solid var(--border);
+}
+
+.carousel-container {
+    position: relative;
+    width: 100%;
+    overflow: hidden;
+    height: 400px;
+    background: #f1f5f9;
+}
+
+.carousel-img {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    opacity: 0;
+    transition: opacity 0.5s ease-in-out;
+    z-index: 1;
+}
+
+.carousel-img.active {
+    opacity: 1;
+    z-index: 2;
+}
+
+.carousel-btn {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: rgba(0,0,0,0.5);
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    cursor: pointer;
+    z-index: 10;
+    border-radius: 50%;
+    font-size: 18px;
+}
+
+.carousel-btn.prev {
+    left: 10px;
+}
+
+.carousel-btn.next {
+    right: 10px;
+}
+
+.carousel-dots {
+    position: absolute;
+    bottom: 10px;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    gap: 8px;
+    z-index: 10;
+}
+
+.dot {
+    width: 10px;
+    height: 10px;
+    background: rgba(255,255,255,0.5);
+    border-radius: 50%;
+    cursor: pointer;
+}
+
+.dot.active {
+    background: var(--vibrant-action);
+}
+
+.product-info {
+    padding: 20px;
+    text-align: center;
+}
+
+.headline {
+    font-size: 24px;
+    font-weight: 700;
+    margin-bottom: 8px;
+    color: #0f172a;
+}
+
+.description {
+    font-size: 15px;
+    color: var(--text-muted);
+    margin-bottom: 15px;
+}
+
+.price-container {
+    display: flex;
+    justify-content: center;
+    align-items: baseline;
+    gap: 12px;
+}
+
+.price-old {
+    text-decoration: line-through;
+    color: #94a3b8;
+    font-size: 18px;
+}
+
+.price-current {
+    font-size: 32px;
+    font-weight: 800;
+    color: var(--vibrant-action);
+}
+
+/* Bundle Section */
+.bundle-section {
+    padding: 20px;
+}
+
+.bundle-box {
+    background: #fff7ed;
+    border: 2px dashed var(--vibrant-action);
+    border-radius: 12px;
+    padding: 20px;
+    text-align: center;
+    box-shadow: 0 4px 6px -1px rgba(255, 107, 0, 0.1);
+}
+
+.bundle-box h3 {
+    color: var(--vibrant-action);
+    margin-bottom: 8px;
+    font-weight: 800;
+}
+
+.bundle-price {
+    font-size: 28px;
+    font-weight: 700;
+    color: #9a3412;
+    margin: 10px 0;
+}
+
+/* Custom Checkbox */
+.bundle-checkbox-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    cursor: pointer;
+    font-weight: 600;
+    margin-top: 10px;
+    user-select: none;
+}
+
+.bundle-checkbox-container input {
+    width: 20px;
+    height: 20px;
+    accent-color: var(--vibrant-action);
+}
+
+.hidden {
+    display: none !important;
+}
+
+/* Checkout Form Section */
+.checkout-section {
+    padding: 20px;
+    background: var(--white);
+    border-radius: 16px 16px 0 0;
+    box-shadow: 0 -4px 6px -1px rgba(0,0,0,0.05);
+}
+
+.section-title {
+    font-size: 22px;
+    text-align: center;
+    margin-bottom: 20px;
+    font-weight: 700;
+}
+
+.form-group {
+    margin-bottom: 16px;
+}
+
+.row-group {
+    display: flex;
+    gap: 10px;
+}
+
+.form-input {
+    width: 100%;
+    padding: 14px 16px;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    font-size: 16px;
+    font-family: inherit;
+    background: #f8fafc;
+    color: var(--text-main);
+    outline: none;
+    transition: border-color 0.2s;
+}
+
+.form-input:focus {
+    border-color: var(--vibrant-action);
+    background: var(--white);
+}
+
+select.form-input {
+    appearance: none;
+    background-image: url("data:image/svg+xml;charset=UTF-8,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%2364748b' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3e%3cpolyline points='6 9 12 15 18 9'%3e%3c/polyline%3e%3c/svg%3e");
+    background-repeat: no-repeat;
+    background-position: right 1rem center;
+    background-size: 1em;
+}
+
+.error-msg {
+    display: none;
+    color: #dc2626;
+    font-size: 13px;
+    margin-top: 5px;
+}
+
+.total-display {
+    text-align: center;
+    font-size: 18px;
+    font-weight: 600;
+    margin-top: 20px;
+    padding: 15px;
+    background: #f1f5f9;
+    border-radius: 8px;
+}
+
+#finalTotal {
+    color: var(--vibrant-action);
+    font-size: 22px;
+    font-weight: 800;
+}
+
+/* Sticky Action Button */
+.sticky-action {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    background: rgba(255, 255, 255, 0.95);
+    backdrop-filter: blur(5px);
+    padding: 15px 20px;
+    box-shadow: 0 -2px 10px rgba(0,0,0,0.1);
+    z-index: 100;
+}
+
+.vibrant-btn {
+    width: 100%;
+    background-color: var(--vibrant-action);
+    color: var(--white);
+    font-family: inherit;
+    font-size: 18px;
+    font-weight: 700;
+    padding: 16px;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    box-shadow: 0 4px 14px rgba(255, 107, 0, 0.4);
+    animation: pulse 2s infinite;
+    transition: transform 0.1s, background-color 0.2s;
+}
+
+.vibrant-btn:active {
+    transform: scale(0.98);
+    background-color: var(--vibrant-hover);
+}
+
+@keyframes pulse {
+    0% {
+        box-shadow: 0 0 0 0 rgba(255, 107, 0, 0.7);
+    }
+    70% {
+        box-shadow: 0 0 0 10px rgba(255, 107, 0, 0);
+    }
+    100% {
+        box-shadow: 0 0 0 0 rgba(255, 107, 0, 0);
+    }
+}
+
+/* Modal */
+.modal {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.5);
+    z-index: 1000;
+    align-items: center;
+    justify-content: center;
+}
+
+.modal-content {
+    background: #fff;
+    padding: 30px;
+    border-radius: 16px;
+    text-align: center;
+    width: 90%;
+    max-width: 400px;
+}

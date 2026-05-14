@@ -1,0 +1,79 @@
+# ============================================================
+# JanaKids — .gitignore
+# Security-first: excludes all sensitive, binary, and
+# generated files from version control.
+# ============================================================
+
+# --- Environment & Secrets ---
+.env
+.env.*
+!.env.example
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+.Python
+pip-log.txt
+pip-delete-this-directory.txt
+
+# --- Virtual Environments ---
+venv/
+.venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# --- Database / Instance Data ---
+instance/
+*.db
+*.sqlite
+*.sqlite3
+
+# --- Logs ---
+*.log
+logs/
+
+# --- Binary Executables (Cloudflare, Nginx) ---
+cloudflared.exe
+cloudflared32.exe
+cloudflared
+nginx-1.24.0/
+nginx/
+
+# --- Large Binary / Archive Files ---
+*.rar
+*.zip
+*.tar.gz
+*.tar
+*.7z
+
+# --- Media Files (root-level only, not static/img/) ---
+*.mp3
+*.MP3
+*.wav
+
+# --- Root-Level Screenshots (dev/test artifacts) ---
+/*.PNG
+/*.JPG
+/*.JPEG
+/*.png
+/*.jpg
+/*.jpeg
+
+# --- OS & Editor ---
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
+*.suo
+*.user
+
+# --- Build Artifacts ---
+dist/
+build/
+*.egg-info/
