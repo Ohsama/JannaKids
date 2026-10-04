@@ -1,4 +1,4 @@
-# 🛍️ JanaKids
+﻿# ðŸ›ï¸ JanaKids
 
 ![Python](https://img.shields.io/badge/Python-3.10%2B-blue?logo=python)
 ![Flask](https://img.shields.io/badge/Flask-3.0.0-lightgrey?logo=flask)
@@ -6,25 +6,25 @@
 ![License](https://img.shields.io/badge/License-MIT-green)
 ![Platform](https://img.shields.io/badge/Platform-Windows-0078D6?logo=windows)
 
-**JanaKids** is a full-stack, production-ready e-commerce web application designed for the Algerian market. Built with Flask and served via Waitress + Nginx, it provides a high-converting customer landing page and a powerful admin dashboard — all deployable publicly in seconds via Cloudflare Tunnel.
+**JanaKids** is a full-stack, production-ready e-commerce web application designed for the Algerian market. Built with Flask and served via Waitress + Nginx, it provides a high-converting customer landing page and a powerful admin dashboard â€” all deployable publicly in seconds via Cloudflare Tunnel.
 
 ---
 
-## ✨ Key Features
+## âœ¨ Key Features
 
-- 🛒 **Order Management System** — Customers place orders directly from the landing page with full name, phone, wilaya, commune, color, size, and delivery preferences.
-- 📦 **Bundle Offers** — Configurable bundle product offers (e.g. buy 2 and save) with automatic price calculation.
-- 🗺️ **Algeria-Aware** — Integrated wilaya & commune selectors covering all 58 Algerian wilayas with real commune data.
-- 🚚 **Dynamic Shipping Rules** — Admins set desk and domicile delivery prices per wilaya from the dashboard.
-- 🔒 **Secure Admin Dashboard** — Password-protected admin panel with order status tracking and revenue statistics.
-- 📊 **Real-Time Stats** — Dashboard displays total orders, pending confirmations, and total revenue from delivered orders.
-- 🌐 **Cloudflare Tunnel Integration** — One-command public URL generation — no port-forwarding or DNS configuration needed.
-- ⚡ **Production-Ready** — Served via Waitress (multi-threaded WSGI) behind Nginx as a reverse proxy.
-- 🖼️ **Product Image Carousel** — Dynamic image slideshow on the landing page.
+- ðŸ›’ **Order Management System** â€” Customers place orders directly from the landing page with full name, phone, wilaya, commune, color, size, and delivery preferences.
+- ðŸ“¦ **Bundle Offers** â€” Configurable bundle product offers (e.g. buy 2 and save) with automatic price calculation.
+- ðŸ—ºï¸ **Algeria-Aware** â€” Integrated wilaya & commune selectors covering all 58 Algerian wilayas with real commune data.
+- ðŸšš **Dynamic Shipping Rules** â€” Admins set desk and domicile delivery prices per wilaya from the dashboard.
+- ðŸ”’ **Secure Admin Dashboard** â€” Password-protected admin panel with order status tracking and revenue statistics.
+- ðŸ“Š **Real-Time Stats** â€” Dashboard displays total orders, pending confirmations, and total revenue from delivered orders.
+- ðŸŒ **Cloudflare Tunnel Integration** â€” One-command public URL generation â€” no port-forwarding or DNS configuration needed.
+- âš¡ **Production-Ready** â€” Served via Waitress (multi-threaded WSGI) behind Nginx as a reverse proxy.
+- ðŸ–¼ï¸ **Product Image Carousel** â€” Dynamic image slideshow on the landing page.
 
 ---
 
-## 🛠️ Tech Stack
+## ðŸ› ï¸ Tech Stack
 
 | Layer | Technology |
 |---|---|
@@ -38,7 +38,7 @@
 
 ---
 
-## 🚀 Getting Started
+## ðŸš€ Getting Started
 
 ### Prerequisites
 
@@ -97,42 +97,42 @@ Simply double-click `start_website.bat`. This will:
 2. Start Nginx as a reverse proxy (port 8080)
 3. Open a Cloudflare Tunnel and print your public URL
 
-> ⚠️ **Production prerequisites:** Place `cloudflared32.exe` and the `nginx-1.24.0/` directory in the project root. These are not included in the repository due to size constraints. Download them from their official sources.
+> âš ï¸ **Production prerequisites:** Place `cloudflared32.exe` and the `nginx-1.24.0/` directory in the project root. These are not included in the repository due to size constraints. Download them from their official sources.
 
 ---
 
-## 📁 Project Structure
+## ðŸ“ Project Structure
 
 ```
 JanaKids/
-├── app.py                  # Main Flask application & all API routes
-├── models.py               # SQLAlchemy models (Order, ShippingRule)
-├── run_prod.py             # Waitress production server launcher
-├── fetch_cities.py         # Algeria wilaya/commune data generator
-├── start_website.bat       # Windows one-click production launcher
-├── requirements.txt        # Python dependencies
-├── .env.example            # Environment variable template
-├── static/
-│   ├── css/
-│   │   ├── style.css       # Landing page styles
-│   │   └── admin.css       # Admin dashboard styles
-│   ├── js/
-│   │   ├── app.js          # Customer-facing order logic
-│   │   ├── admin.js        # Admin dashboard logic
-│   │   └── algeria_data.js # Complete Algeria wilaya/commune dataset
-│   └── img/
-│       └── carousel/       # Product images
-└── templates/
-    ├── index.html          # Customer landing page
-    ├── admin.html          # Admin dashboard
-    └── login.html          # Admin login
+â”œâ”€â”€ app.py                  # Main Flask application & all API routes
+â”œâ”€â”€ models.py               # SQLAlchemy models (Order, ShippingRule)
+â”œâ”€â”€ run_prod.py             # Waitress production server launcher
+â”œâ”€â”€ fetch_cities.py         # Algeria wilaya/commune data generator
+â”œâ”€â”€ start_website.bat       # Windows one-click production launcher
+â”œâ”€â”€ requirements.txt        # Python dependencies
+â”œâ”€â”€ .env.example            # Environment variable template
+â”œâ”€â”€ static/
+â”‚   â”œâ”€â”€ css/
+â”‚   â”‚   â”œâ”€â”€ style.css       # Landing page styles
+â”‚   â”‚   â””â”€â”€ admin.css       # Admin dashboard styles
+â”‚   â”œâ”€â”€ js/
+â”‚   â”‚   â”œâ”€â”€ app.js          # Customer-facing order logic
+â”‚   â”‚   â”œâ”€â”€ admin.js        # Admin dashboard logic
+â”‚   â”‚   â””â”€â”€ algeria_data.js # Complete Algeria wilaya/commune dataset
+â”‚   â””â”€â”€ img/
+â”‚       â””â”€â”€ carousel/       # Product images
+â””â”€â”€ templates/
+    â”œâ”€â”€ index.html          # Customer landing page
+    â”œâ”€â”€ admin.html          # Admin dashboard
+    â””â”€â”€ login.html          # Admin login
 ```
 
 ---
 
-## 🔐 Security Notice
+## ðŸ” Security Notice
 
-> **⚠️ Important:** Before deploying to production, ensure you:
+> **âš ï¸ Important:** Before deploying to production, ensure you:
 >
 > 1. Set a strong, random `SECRET_KEY` in your `.env` file.
 > 2. Change the default `ADMIN_PASSWORD` from `admin123` to a strong password via `.env`.
@@ -142,7 +142,18 @@ The default fallback values in `app.py` are for local development only and must 
 
 ---
 
-## 📄 License
+## ðŸ“„ License
 
-This project is licensed under the **MIT License**.
-Copyright © 2026 **Boukhalfa Oussama** — see the [LICENSE](LICENSE) file for details.
+This project is licensed under the ****.
+Copyright Â© 2026 **Boukhalfa Oussama** â€” see the [LICENSE](LICENSE) file for details.
+---
+
+## License
+
+**All Rights Reserved (c) 2024-2026 Oussama Boukhalfa**
+
+This project is published for **portfolio and showcase purposes only**.
+You may view the source code, but you may not copy, modify, distribute,
+sublicense, or use it commercially without explicit written permission.
+
+See [LICENSE](./LICENSE) for full terms.
